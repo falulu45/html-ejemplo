@@ -1,0 +1,24 @@
+html {
+  font-family: "Inter Tight", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  margin: 0;
+  padding: 0;
+}
+body{
+    padding: 0;
+    margin: 0;
+    background-color: brown;
+}
+h1,h2,h3, a, p{
+    color: white;
+}
+.caja {
+    background-color: white;
+    color: red;
+}
+
+.caja h1 {
+    color: brown;
+}
